@@ -1,116 +1,100 @@
-# ⋆｡°✩ Hey, I'm Pixel-ux-cyber! ✩°｡⋆
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Cybersecurity+Learner+%F0%9F%94%90;CTF+Enthusiast+%F0%9F%8E%AF;Learning+%2B+Building+%2B+Breaking+%F0%9F%92%BB;Welcome+to+my+little+corner+of+GitHub+%E2%9C%A8" />
-</p>
-
-<p align="center">
-  ♡ 🐈‍⬛ ♡ 🔐 ♡ 💻 ♡ 🎀 ♡ 🕸️ ♡
-</p>
-
-## 🖤 About Me
-
-Hi!! I'm **Pixel-ux-cyber** 👋
-
-I'm learning **cybersecurity** and slowly building my skills one challenge at a time.
+# ♡₊˚ 🐈‍⬛・₊✧ pixel-ux-cyber ✧₊・🐈‍⬛ ˚₊♡
 
 ```text
-┌─────────────────────────────────────┐
-│  currently learning...              │
-│                                     │
-│  🔐 Cybersecurity                   │
-│  🐧 Linux                           │
-│  🌐 Web Security                    │
-│  🕵️ Digital Forensics               │
-│  💻 Python                          │
-│  🎯 CTFs                            │
-└─────────────────────────────────────┘
+╭──────────────────────────────────────────────────────────────╮
+│                                                              │
+│        /\_/\\                    ♡                           │
+│       ( o.o )       ───────  quiet mind, curious soul       │
+│        > ^ <        ───────  learning cybersecurity         │
+│                                                              │
+│   ┌───────────────────────┐     ┌────────────────────────┐   │
+│   │ $ whoami              │     │ $ cat about-me.txt     │   │
+│   │                       │     │                        │   │
+│   │ pixel-ux-cyber        │     │ quiet • curious        │   │
+│   │ beginner hacker 🌱    │     │ music • acoustic 🎸   │   │
+│   │ linux learner 🐧      │     │ cybersecurity 🔐       │   │
+│   │ homeschooler 📚       │     │ learning every day ♡  │   │
+│   └───────────────────────┘     └────────────────────────┘   │
+│                                                              │
+╰──────────────────────────────────────────────────────────────╯
 ```
 
-## 🧠 What I'm Learning
-
-* 🔐 Cybersecurity fundamentals
-* 🌐 Web application security
-* 🐧 Linux & command line
-* 🔎 Digital forensics
-* 🕵️ Recon & enumeration
-* 🧩 Capture The Flag challenges
-* 💻 Python & scripting
-* 🛡️ Defensive security
-
-## 🎯 My Goals
-
-> ✦ Become really good at cybersecurity
-> ✦ Build cool security projects
-> ✦ Learn something new every day
-> ✦ Build a strong cybersecurity portfolio
-> ✦ Keep breaking things... **ethically** 😭🔐
-
-## 🏆 My Cybersecurity Journey
-
-### TryHackMe
-
-I've been using **TryHackMe** to practice practical cybersecurity skills through rooms, challenges and CTFs.
-
-Some things I've been exploring:
-
-`Linux` `Web Security` `Forensics` `Networking` `CTFs` `Burp Suite` `Wireshark`
-
-## 🛠️ Tools & Technologies
-
-<p align="center">
-
-![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge\&logo=linux\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge\&logo=python\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge\&logo=github\&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-111111?style=for-the-badge\&logo=burpsuite\&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-111111?style=for-the-badge\&logo=wireshark\&logoColor=white)
-
-</p>
-
-## 📂 Projects
-
-### 🔐 Cybersecurity Portfolio
-
-> My experiments, write-ups, scripts and cybersecurity projects.
-
-### 🧩 CTF Write-ups
-
-> Notes and write-ups from challenges I've solved while learning.
-
-### 💻 Coding Projects
-
-> Small projects I'm building while improving my programming skills.
-
-*More coming soon... 👀*
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pixel-ux-cyber&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🌙 Currently...
+### ♡₊˚ currently learning
 
 ```text
-╭────────────────────────────╮
-│  📚 learning cybersecurity │
-│  🧩 solving CTFs           │
-│  💻 building projects      │
-│  🔎 exploring security     │
-│  ✨ having fun with it     │
-╰────────────────────────────╯
+🔐 cybersecurity    ███████░░░  learning
+🐧 linux             ██████░░░░  learning
+🧩 CTFs              █████░░░░░  learning
+🐍 python            ████░░░░░░  learning
+🌐 web security      ████░░░░░░  learning
+```
+
+### ₊˚⊹ things i like
+
+`🎸 acoustic music`　`🎹 piano`　`🎧 late-night playlists`
+`🐈 cats`　`🌙 quiet nights`　`💻 computers`　`🔐 cybersecurity`
+
+### ♡₊˚ my cyber journey
+
+```text
+       learning
+          ↓
+     ┌──────────┐
+     │   CTFs   │
+     └────┬─────┘
+          ↓
+     ┌──────────┐
+     │  Linux   │
+     └────┬─────┘
+          ↓
+     ┌──────────┐
+     │   Web    │
+     │ Security │
+     └────┬─────┘
+          ↓
+     ┌──────────┐
+     │  build   │
+     │  + grow  │
+     └──────────┘
+```
+
+### 🎧 currently playing
+
+> ♫ acoustic music
+> ♫ headphones on
+> ♫ learning something new
+
+### 🖤 currently watching
+
+**Shadyy — How to Leverage Vulnerabilities**
+
+[▶️ Watch on YouTube](https://www.youtube.com/)
+
+### ₊˚⊹ goals
+
+* ♡ learn something new every day
+* ♡ get better at CTFs
+* ♡ build cool cybersecurity projects
+* ♡ make my first proper security portfolio
+* ♡ keep learning even when things get confusing
+
+```text
+╭────────────────────────────────────────────────────────╮
+│                                                        │
+│   $ echo "progress > perfection"                      │
+│                                                        │
+│   [████████░░] learning...                             │
+│                                                        │
+│   "still a beginner, but i'm getting there." ♡        │
+│                                                        │
+╰────────────────────────────────────────────────────────╯
 ```
 
 <p align="center">
-  <b>「 learning • hacking • building • growing 」</b>
+
+♡ ⋆｡ﾟ✶°🔐°✶｡ﾟ⋆ ♡ ⋆｡ﾟ✶°🎸°✶｡ﾟ⋆ ♡
+
+**thanks for visiting my little corner of github ♡**
+
 </p>
 
-<p align="center">
-  ⋆｡ﾟ✶°✨°✶｡ﾟ⋆
-</p>
-
-<p align="center">
-  <i>Thanks for visiting my profile! ♡</i>
-</p>
