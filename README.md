@@ -1,100 +1,55 @@
-# ♡₊˚ 🐈‍⬛・₊✧ pixel-ux-cyber ✧₊・🐈‍⬛ ˚₊♡
-
-```text
-╭──────────────────────────────────────────────────────────────╮
-│                                                              │
-│        /\_/\\                    ♡                           │
-│       ( o.o )       ───────  quiet mind, curious soul       │
-│        > ^ <        ───────  learning cybersecurity         │
-│                                                              │
-│   ┌───────────────────────┐     ┌────────────────────────┐   │
-│   │ $ whoami              │     │ $ cat about-me.txt     │   │
-│   │                       │     │                        │   │
-│   │ pixel-ux-cyber        │     │ quiet • curious        │   │
-│   │ beginner hacker 🌱    │     │ music • acoustic 🎸   │   │
-│   │ linux learner 🐧      │     │ cybersecurity 🔐       │   │
-│   │ homeschooler 📚       │     │ learning every day ♡  │   │
-│   └───────────────────────┘     └────────────────────────┘   │
-│                                                              │
-╰──────────────────────────────────────────────────────────────╯
-```
-
-### ♡₊˚ currently learning
-
-```text
-🔐 cybersecurity    ███████░░░  learning
-🐧 linux             ██████░░░░  learning
-🧩 CTFs              █████░░░░░  learning
-🐍 python            ████░░░░░░  learning
-🌐 web security      ████░░░░░░  learning
-```
-
-### ₊˚⊹ things i like
-
-`🎸 acoustic music`　`🎹 piano`　`🎧 late-night playlists`
-`🐈 cats`　`🌙 quiet nights`　`💻 computers`　`🔐 cybersecurity`
-
-### ♡₊˚ my cyber journey
-
-```text
-       learning
-          ↓
-     ┌──────────┐
-     │   CTFs   │
-     └────┬─────┘
-          ↓
-     ┌──────────┐
-     │  Linux   │
-     └────┬─────┘
-          ↓
-     ┌──────────┐
-     │   Web    │
-     │ Security │
-     └────┬─────┘
-          ↓
-     ┌──────────┐
-     │  build   │
-     │  + grow  │
-     └──────────┘
-```
-
-### 🎧 currently playing
-
-> ♫ acoustic music
-> ♫ headphones on
-> ♫ learning something new
-
-### 🖤 currently watching
-
-**Shadyy — How to Leverage Vulnerabilities**
-
-[▶️ Watch on YouTube](https://www.youtube.com/)
-
-### ₊˚⊹ goals
-
-* ♡ learn something new every day
-* ♡ get better at CTFs
-* ♡ build cool cybersecurity projects
-* ♡ make my first proper security portfolio
-* ♡ keep learning even when things get confusing
-
-```text
-╭────────────────────────────────────────────────────────╮
-│                                                        │
-│   $ echo "progress > perfection"                      │
-│                                                        │
-│   [████████░░] learning...                             │
-│                                                        │
-│   "still a beginner, but i'm getting there." ♡        │
-│                                                        │
-╰────────────────────────────────────────────────────────╯
-```
+# ⋆｡°✩ Hey, I'm Pixel-ux-cyber! ✩°｡⋆
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Cybersecurity+Learner+%F0%9F%94%90;CTF+Enthusiast+%F0%9F%8E%AF;Learning+%2B+Building+%2B+Growing+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8E%80" />
+</p>
 
-♡ ⋆｡ﾟ✶°🔐°✶｡ﾟ⋆ ♡ ⋆｡ﾟ✶°🎸°✶｡ﾟ⋆ ♡
+<p align="center">
+♡ 🔐 ♡ 🎸 ♡ 🐧 ♡ 💻 ♡ 🎧 ♡
+</p>
 
-**thanks for visiting my little corner of github ♡**
+## 🖤 About Me
 
+I'm a quiet, curious beginner learning **cybersecurity** 🌱
+I love **acoustic music, Linux, CTFs, and learning new things**.
+
+```text
+╭──────────────────────────────────╮
+│  🔐 cybersecurity learner        │
+│  🐧 linux enthusiast             │
+│  🎸 acoustic music lover         │
+│  🧩 CTF enjoyer                  │
+│  🌱 learning every day           │
+╰──────────────────────────────────╯
+```
+
+## 🧠 Currently Learning
+
+`Cybersecurity` `Linux` `CTFs` `Python` `Web Security`
+
+## 🎧 Things I Like
+
+🎸 Acoustic music · 🎹 Piano · 🎧 Playlists · 🌙 Quiet nights · 💻 Cyber
+
+## 🎯 Goals
+
+* ✦ Get better at cybersecurity
+* ✦ Solve more CTFs
+* ✦ Build cool projects
+* ✦ Keep learning & improving
+
+## 📺 Inspirations
+
+* ✦ ♡ Jen Easter ♡ ─── The Cyber Protector!🛡️✨
+* ✦ ♡ Keren Elazari ♡ ─── The Friendly Hacker! 💻🌸
+* ✦ ♡ Theresa Payton ♡ ─── The White House Pioneer! 🏛️⭐
+* ✦ ♡ Sarah Armstrong-Smith ♡ ─── The Tech Superhero! 🚀💫
+
+<p align="center">
+⋆｡ﾟ✶°🔐°✶｡ﾟ⋆
+<br>
+<i>learning quietly, building loudly.</i>
+<br>
+♡ thanks for visiting ♡
 </p>
 
