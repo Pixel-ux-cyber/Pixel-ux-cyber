@@ -1,4 +1,4 @@
-# ⋆｡°✩ Hey, I'm Pixel-ux-cyber! ✩°｡⋆
+# ⋆｡°✩ Hey! ✩°｡⋆
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Cybersecurity+Learner+%F0%9F%94%90;CTF+Enthusiast+%F0%9F%8E%AF;Learning+%2B+Building+%2B+Growing+%E2%9C%A8;Welcome+to+my+little+corner+of+GitHub+%F0%9F%8E%80" />
